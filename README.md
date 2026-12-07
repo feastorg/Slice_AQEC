@@ -1,18 +1,66 @@
-# Slice Template
+# Aqua Electrical Conductivity Sensor (AQEC)
 
-Template for creating BREAD slices.
+AQEC measures the electrical conductivity of water, for aquaponics and
+hydroponics experiments, with a conductivity cell on a BNC
+jack (J2). A CD4060 oscillator and divider (U3) makes a square wave that
+U2A (TL074) scales and drives into the cell. U2B, a transimpedance
+amplifier, turns the cell current into a voltage, and a precision
+full-wave rectifier (U2C, U2D) gives a DC level on the Nano's A0. A
+TPS60400 charge pump (U4) makes the -5 V rail.
 
-## Introduction
+**Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
+**Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-[Short introduction on the project.]
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_AQEC/)
 
-## Usage
+## Connections
 
-[Explain how to use the project. Include examples and screenshots if applicable.]
+| Ref | Label on the board | What it carries |
+| --- | --- | --- |
+| J2 | none (BNC jack) | Conductivity cell: centre pin is the excitation output (CT_EXC_OUT), the outer contact the sense input (CT_SENS_IN) |
 
-## Documentation
+On the schematic the BNC's outer contact is the sense input, not ground;
+only its two mounting posts are on GND.
 
-Please refer to the [docs](/docs) for more info.
+## Nano pin map
+
+| Pin | Net | Purpose |
+| --- | --- | --- |
+| D2 | ESTOP | E-stop input, LOW = stop: bus pin 6 through R13 (1k), R14 (100k) to GND |
+| D3 | INT | slot bus INT |
+| D4 | SYNC | slot bus SYNC |
+| D5 | LED | status LED D1 (WS2812B-4020) |
+| A0 | EC_IN | rectified conductivity signal |
+| A4 / A5 | I2C_DAT / I2C_CLK | slot bus I2C |
+
+## Status
+
+- Built: not yet built. The silkscreen title reads "R1 11-2026".
+- Tested: no bench records. The front end has a SPICE check (see Use).
+- Known issues: [#8](https://github.com/feastorg/Slice_AQEC/issues/8)
+  (buck values, part numbers, thermal spokes and the silk title, left
+  after core v1) and [#2](https://github.com/feastorg/Slice_AQEC/issues/2)
+  (-5V vias in the C9, C11 and C13 pads, for r2).
+
+## Use
+
+**Cell constant.** JP1 and JP2 are solder jumpers, open as supplied.
+Close one of them to give U2B its feedback resistor:
+
+| Jumper | Feedback | Cell (schematic label) |
+| --- | --- | --- |
+| JP2 | R4, 820 Ω | K = 1 |
+| JP1 | R3, 8.2 kΩ | K = 10 |
+
+With JP2 closed, A0 reads about 160.8 / R volts for a cell resistance of
+R ohms: 0.161 V at 1 kΩ and 1.61 V at 100 Ω. JP1 gives the same curve at
+ten times the resistance. These figures come from the SPICE check in
+`hardware/sim/` (`expect.toml`); run `python3 hardware/sim/check.py` from
+the repo root with `kicad-cli` and `ngspice` on PATH.
+
+Firmware: none yet. Firmware for this board must read the e-stop (D2)
+with no internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-polarity)
+requires of a G3 board.
 
 ---
 
