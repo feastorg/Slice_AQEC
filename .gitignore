@@ -38,3 +38,4 @@ design-block-lib-table
 
 # SPICE netlists and decks generated from hardware/sim/ by hardware/sim/check.py
 build/
+_gate_out/
