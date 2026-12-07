@@ -568,183 +568,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2590,7 +2413,7 @@
 		(uuid "b33b052a-0864-4660-97b5-18f670fe2a14")
 	)
 	(junction
-		(at 158.75 125.73)
+		(at 166.37 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b345fa4d-80f3-4768-a169-05958d62b2c4")
@@ -2620,7 +2443,7 @@
 		(uuid "c18bfed0-8e97-49a8-a600-22eb38a3fcc0")
 	)
 	(junction
-		(at 158.75 158.75)
+		(at 166.37 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc9926cb-0af1-4a8d-8d5e-ffa4d2568dce")
@@ -2650,7 +2473,7 @@
 		(uuid "f1acd8ef-7951-405b-a901-300dde2c04d8")
 	)
 	(junction
-		(at 143.51 58.42)
+		(at 143.51 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa82a93a-266b-471a-92f0-b6bd28c0b202")
@@ -2729,7 +2552,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 148.59) (xy 158.75 148.59)
+			(xy 148.59 148.59) (xy 166.37 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2806,26 +2629,6 @@
 			(type default)
 		)
 		(uuid "1794e2d8-557a-4593-a3f8-af3a7b8c1639")
-	)
-	(wire
-		(pts
-			(xy 143.51 57.15) (xy 143.51 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1835cc4b-e240-41f2-a232-4702c33a855f")
-	)
-	(wire
-		(pts
-			(xy 133.35 57.15) (xy 133.35 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18d82b75-324a-4ab4-a6a0-306ff66f2e70")
 	)
 	(wire
 		(pts
@@ -2919,7 +2722,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 58.42) (xy 143.51 58.42)
+			(xy 148.59 55.88) (xy 143.51 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3019,7 +2822,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 135.89) (xy 158.75 134.62)
+			(xy 166.37 135.89) (xy 166.37 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3046,16 +2849,6 @@
 			(type default)
 		)
 		(uuid "3c4ded19-800a-417a-9f02-754ad939c149")
-	)
-	(wire
-		(pts
-			(xy 143.51 48.26) (xy 143.51 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d402fcf-0580-4467-8951-c14728a27b81")
 	)
 	(wire
 		(pts
@@ -3109,16 +2902,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 48.26) (xy 133.35 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53e50510-0fed-4bc0-b313-ccdda8fedf29")
-	)
-	(wire
-		(pts
 			(xy 106.68 95.25) (xy 115.57 95.25)
 		)
 		(stroke
@@ -3129,7 +2912,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 139.7) (xy 189.23 143.51)
+			(xy 184.15 139.7) (xy 184.15 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3239,7 +3022,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 148.59) (xy 158.75 149.86)
+			(xy 166.37 148.59) (xy 166.37 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3469,7 +3252,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 157.48) (xy 158.75 158.75)
+			(xy 166.37 157.48) (xy 166.37 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3609,7 +3392,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 125.73) (xy 158.75 127)
+			(xy 166.37 125.73) (xy 166.37 127)
 		)
 		(stroke
 			(width 0)
@@ -3719,7 +3502,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 151.13) (xy 189.23 157.48)
+			(xy 184.15 151.13) (xy 184.15 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3789,7 +3572,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 58.42) (xy 133.35 58.42)
+			(xy 143.51 55.88) (xy 133.35 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3869,7 +3652,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 135.89) (xy 158.75 135.89)
+			(xy 148.59 135.89) (xy 166.37 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3929,7 +3712,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 139.7) (xy 201.93 139.7)
+			(xy 184.15 139.7) (xy 201.93 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4068,7 +3851,7 @@
 		(uuid "4cea3685-35ed-419b-8f9d-e97e92015383")
 	)
 	(label "GND"
-		(at 148.59 58.42 180)
+		(at 148.59 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4098,7 +3881,7 @@
 		(uuid "63c92c7c-a13d-4bc5-9bda-ac4148e83004")
 	)
 	(label "GND"
-		(at 189.23 157.48 0)
+		(at 184.15 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4158,7 +3941,7 @@
 		(uuid "aeea0580-15aa-4ad2-aab9-37c2b470b7c9")
 	)
 	(label "-5V"
-		(at 189.23 139.7 0)
+		(at 184.15 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4588,7 +4371,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 25V X7R"
 			(at 234.188 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4728,7 +4511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 67.31 25.4 0)
 		(mirror x)
 		(unit 1)
@@ -4750,7 +4533,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 16V X5R"
 			(at 70.104 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5200,25 +4983,25 @@
 		(dnp no)
 		(uuid "51d042e3-e4a2-4295-a024-1ab1ab46786b")
 		(property "Reference" "C6"
-			(at 59.436 26.416 0)
+			(at 54.61 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n"
-			(at 59.436 23.876 0)
+		(property "Value" "100n 50V X7R"
+			(at 54.61 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -5270,8 +5053,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 158.75 153.67 180)
+		(lib_id "Device:C")
+		(at 166.37 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5281,25 +5064,25 @@
 		(dnp no)
 		(uuid "5715d515-e2fc-49d2-b075-ba5a8bf8eeeb")
 		(property "Reference" "C13"
-			(at 166.37 155.194 0)
+			(at 167.005 151.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 166.37 152.654 0)
+		(property "Value" "10u 16V X5R"
+			(at 167.005 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -5314,7 +5097,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 153.67 0)
+			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5325,7 +5108,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 158.75 153.67 0)
+			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5441,8 +5224,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 158.75 130.81 0)
+		(lib_id "Device:C")
+		(at 166.37 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5452,7 +5235,7 @@
 		(dnp no)
 		(uuid "68256427-3e33-4345-a230-b1472b5739d4")
 		(property "Reference" "C12"
-			(at 161.544 128.778 0)
+			(at 167.005 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5462,8 +5245,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
-			(at 161.544 131.318 0)
+		(property "Value" "10u 16V X5R"
+			(at 167.005 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5485,7 +5268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 130.81 0)
+			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5496,7 +5279,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 158.75 130.81 0)
+			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5659,7 +5442,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 150.876 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6346,7 +6129,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 150.876 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6190,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 189.23 147.32 0)
+		(at 184.15 147.32 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6418,25 +6201,25 @@
 		(dnp no)
 		(uuid "b0ce50d3-c6c1-433d-b7db-bb4772293126")
 		(property "Reference" "C14"
-			(at 186.436 146.05 0)
+			(at 186.69 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1u"
-			(at 186.436 148.59 0)
+		(property "Value" "1u 25V X7R"
+			(at 186.69 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -6451,7 +6234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 147.32 0)
+			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6462,7 +6245,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 189.23 147.32 0)
+			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6590,7 +6373,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 52.07 50.038 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6730,8 +6513,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 133.35 53.34 0)
+		(lib_id "Device:C")
+		(at 133.35 52.07 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6742,25 +6525,25 @@
 		(dnp no)
 		(uuid "c12f8736-7a74-4a65-91c9-2498f3093352")
 		(property "Reference" "C8"
-			(at 126.492 52.07 0)
+			(at 130.81 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 126.492 54.102 0)
+		(property "Value" "10u 16V X5R"
+			(at 130.81 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -6775,7 +6558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 53.34 0)
+			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +6569,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 133.35 53.34 0)
+			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6824,25 +6607,23 @@
 		(dnp no)
 		(uuid "c40e2125-2d98-423b-99f5-44aecd0fb843")
 		(property "Reference" "C15"
-			(at 196.85 146.05 0)
+			(at 199.39 153.035 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 196.85 148.59 0)
+		(property "Value" "1u 25V X7R"
+			(at 199.39 155.575 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -6996,7 +6777,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20p"
+		(property "Value" "20p 50V C0G"
 			(at 214.884 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +7080,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 143.51 53.34 0)
+		(at 143.51 52.07 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7310,18 +7091,18 @@
 		(dnp no)
 		(uuid "e94315d3-ac3f-4486-882f-de2112ef222b")
 		(property "Reference" "C9"
-			(at 140.97 51.816 0)
+			(at 145.415 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n"
-			(at 140.97 54.356 0)
+		(property "Value" "100n 50V X7R"
+			(at 150.495 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7343,7 +7124,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 53.34 0)
+			(at 143.51 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7354,7 +7135,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 143.51 53.34 0)
+			(at 143.51 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
