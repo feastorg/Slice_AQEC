@@ -5664,7 +5664,7 @@
 			(uuid "b61fa1d8-def5-43c1-8d17-fc09f910b0d7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_KML_CUSTOM_MODELS}/D0016A.stp"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/D0016A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
