@@ -17,6 +17,9 @@ hardware:
   mcu:
     form_factor: nano
   core: v1
+  exceptions:
+  - item: zones.front_edge:J2
+    reason: BNC jack through the front panel; the case notches it
 interfaces:
   host:
     address_default: null
