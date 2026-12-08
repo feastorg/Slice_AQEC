@@ -5,7 +5,7 @@
 	(uuid "6af5c827-277e-4b04-a1e4-2fd0490662b9")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Aqua Electrical Conductivity Sensor / SLC_AQEC / EC Driver + Amp")
+		(title "SLC_AQEC G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
