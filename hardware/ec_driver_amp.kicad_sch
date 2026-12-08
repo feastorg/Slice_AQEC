@@ -4420,6 +4420,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 231.14 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "18b953ee-196a-4a1c-90f0-4acb1448f798")
 		)
@@ -4572,6 +4583,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 67.31 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 67.31 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -5042,6 +5064,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 57.15 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7652309e-d96f-4e09-bf43-201beda3663e")
 		)
@@ -5113,6 +5146,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 166.37 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5284,6 +5328,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 166.37 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5481,6 +5536,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 148.59 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 148.59 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6178,6 +6244,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 148.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1917674a-6c6a-4959-8d01-efbf83852486")
 		)
@@ -6250,6 +6327,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 184.15 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
 			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6422,6 +6510,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 54.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8362fa33-a9fe-46fb-8207-0fcfabcb32bc")
 		)
@@ -6584,6 +6683,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d95f91ba-cd17-4e42-972b-5268d8307798")
 		)
@@ -6654,6 +6764,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 199.39 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
 			(at 199.39 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6816,6 +6937,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 217.17 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C200J5GACTU"
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7140,6 +7272,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 143.51 52.07 0)
 			(hide yes)
 			(show_name no)

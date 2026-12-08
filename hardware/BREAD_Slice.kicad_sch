@@ -5147,6 +5147,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 62.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "766a2e42-9241-46e8-ba83-c178ff8e0475")
 		)
@@ -5462,6 +5473,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 62.23 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
 			(at 62.23 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6602,6 +6624,17 @@
 				)
 			)
 		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 72.39 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5a58e73a-61d1-4d6b-aab0-3595da43b69d")
 		)
@@ -6835,6 +6868,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 31.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1E226M160AB"
 			(at 31.75 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7156,6 +7200,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 22.86 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 22.86 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7509,6 +7564,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 25.4 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12555c89-17d5-400c-8bd4-876155b894d0")
 		)
@@ -7630,6 +7696,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 17.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 17.78 124.46 0)
 			(hide yes)
 			(show_name no)

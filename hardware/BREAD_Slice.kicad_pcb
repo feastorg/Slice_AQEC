@@ -2640,6 +2640,18 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C200J5GACTU"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37a071c2-10e1-4616-aa03-cf52f629cc05")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/d99eff55-c4ef-40d9-aa2a-66aa48085d35")
 		(sheetname "/EC Driver + Amp/")
@@ -3233,6 +3245,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db259368-c6bb-447a-8ba6-0b39b9f6b33c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08e0edab-4cac-46db-8994-455220d4288c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3840,6 +3864,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b6abddc-6ed3-4d90-bbaa-a1bd1f1987d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/17ddd080-7449-48f1-b101-c6ab48bfdcc4")
 		(sheetname "/EC Driver + Amp/")
@@ -4433,6 +4469,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bdd9347b-961f-4507-84d2-f946ed0667da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01264a1e-9167-42cc-91bc-47a2adbdf938")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6321,6 +6369,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2620e933-3272-4c2f-97a4-6b12e347f811")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/b0ce50d3-c6c1-433d-b7db-bb4772293126")
 		(sheetname "/EC Driver + Amp/")
@@ -7121,6 +7181,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "072b4e74-0e64-4817-ae04-164828b5c92d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/bd96d1de-70d8-4309-af80-ab3b8bd8e2c4")
 		(sheetname "/EC Driver + Amp/")
@@ -7314,6 +7386,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0049e076-dbd0-4b2d-b712-63fa4c7f6998")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4ab47a5-e3a6-4685-91a6-bd6ca73f546f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7995,6 +8079,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47722cd4-ad1e-403e-a00a-a0881c9aef2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/68256427-3e33-4345-a230-b1472b5739d4")
 		(sheetname "/EC Driver + Amp/")
@@ -8188,6 +8284,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f5a1e8ef-1e6a-41eb-9184-a26b4465f4d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "549c4268-ed72-44b3-ba90-4fb3df325c9b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9558,6 +9666,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14568c9e-9924-40c3-8d6c-54161471c900")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/c40e2125-2d98-423b-99f5-44aecd0fb843")
 		(sheetname "/EC Driver + Amp/")
@@ -9751,6 +9871,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "177e922d-29f2-4fdc-9dff-e5ebebfa3d16")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5710198b-8be4-4c1e-bc68-d0eedd5ad162")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10152,6 +10284,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9198fad9-5547-4fc3-9b45-1f5c4a70adb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b617acf-2e1e-4ee1-bd07-3dba351d3fe6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11190,6 +11334,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42eb2e3b-239b-48bf-9d53-0f748b6aa252")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/3d3f0c6a-9ddf-476c-9eea-1d835ad6a15b/8141d1e1-8056-40da-9280-f22e3e3fbfda")
 		(sheetname "/EC Driver + Amp/")
@@ -11936,6 +12092,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f02d0fc2-c980-4691-baf8-be9a3183a640")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 270)
 			(layer "B.SilkS")
@@ -12087,6 +12256,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2f2e3567-8b25-45bb-a109-c8c73b442c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8164d611-baa8-4ca5-bbb1-61a4745016be")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12291,6 +12474,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "cc9dfb7f-ac21-45a3-a1bc-7fdefbfe2255")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4521f183-b232-4076-9b10-af842888f443")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13081,6 +13277,20 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "30b0f78d-5f31-48f7-b824-e54fb4712d31")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
@@ -13284,6 +13494,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4fcb1d19-69c2-408d-a7cb-64b817d80ebf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 270)
 			(layer "B.SilkS")
@@ -13435,6 +13658,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d62f5f9a-edfc-4392-a51b-43f085d2d3dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b2a17d96-5a90-4d9c-8ed0-889ba1f4be79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13642,6 +13879,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2773cd5c-8203-41f5-921c-4e1f7ff4b9fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6a10e8f3-49b5-48e0-b5e0-4878220b17ff")
 			(effects
 				(font
 					(size 1.27 1.27)
