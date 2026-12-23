@@ -41,8 +41,7 @@ only its two mounting posts are on GND.
   hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records. The front end has a SPICE check (see Use).
 - Known issues: [#8](https://github.com/feastorg/Slice_AQEC/issues/8)
-  (core v1 follow-ups) and [#2](https://github.com/feastorg/Slice_AQEC/issues/2)
-  (the -5V vias are out of the pads; its SPICE check is still to be rerun).
+  (core v1 follow-ups).
 
 ## Use
 
