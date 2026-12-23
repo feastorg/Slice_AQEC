@@ -4712,7 +4712,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20p"
+		(property "Value" "20p 50V C0G"
 			(at 234.95 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
