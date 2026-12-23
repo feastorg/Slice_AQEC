@@ -35,12 +35,14 @@ only its two mounting posts are on GND.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads "R1 11-2026".
+- Built: not yet built. The silkscreen title reads
+  "BREAD Slice / Aqua Electrical / Conductivity Sensor / SLC_AQEC / G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records. The front end has a SPICE check (see Use).
 - Known issues: [#8](https://github.com/feastorg/Slice_AQEC/issues/8)
-  (buck values, part numbers, thermal spokes and the silk title, left
-  after core v1) and [#2](https://github.com/feastorg/Slice_AQEC/issues/2)
-  (-5V vias in the C9, C11 and C13 pads, for r2).
+  (core v1 follow-ups) and [#2](https://github.com/feastorg/Slice_AQEC/issues/2)
+  (the -5V vias are out of the pads; its SPICE check is still to be rerun).
 
 ## Use
 
