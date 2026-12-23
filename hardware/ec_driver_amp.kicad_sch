@@ -4420,7 +4420,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 231.14 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 231.14 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4501,6 +4512,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 203.2 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4593,7 +4626,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 67.31 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 67.31 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4673,6 +4717,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 196.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2001T5E"
+			(at 196.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17604"
 			(at 196.85 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -4878,6 +4944,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F3602T5E"
+			(at 121.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4360"
+			(at 121.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ff861fb-00f9-4d8a-92ee-88d0b366cb66")
 		)
@@ -4938,7 +5026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+		(property "Datasheet" ""
 			(at 135.89 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4972,6 +5060,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 135.89 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148WX-TP"
+			(at 135.89 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C78740"
 			(at 135.89 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5075,6 +5185,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 57.15 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7652309e-d96f-4e09-bf43-201beda3663e")
 		)
@@ -5156,7 +5277,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 166.37 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 166.37 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -5238,6 +5370,28 @@
 			)
 		)
 		(property "Description" "Unregulated 60-mA Charge Pump Voltage Inverter with Variable Switching Frequency 50 kHz - 250 kHz, SOT-23-5"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS60400DBVR"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9839"
 			(at 212.09 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5338,7 +5492,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 166.37 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 166.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5557,6 +5722,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 148.59 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d79961-c0cf-4428-a313-ebc8cddf0076")
 		)
@@ -5637,6 +5813,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F3602T5E"
+			(at 172.72 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4360"
+			(at 172.72 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db9c924e-9122-412d-a3b2-52758c8cc6fe")
 		)
@@ -5695,7 +5893,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+		(property "Datasheet" ""
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5729,6 +5927,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 146.05 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148WX-TP"
+			(at 146.05 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C78740"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5818,6 +6038,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F8201T5E"
+			(at 82.55 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17828"
+			(at 82.55 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "542a67c9-4e31-4b0b-92b1-171d24b8d4b0")
 		)
@@ -5887,6 +6129,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 82.55 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F8200T5E"
+			(at 82.55 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17837"
 			(at 82.55 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6037,6 +6301,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "MPN" "031-5431-1010"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "MH2"
@@ -6255,6 +6541,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 148.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1917674a-6c6a-4959-8d01-efbf83852486")
 		)
@@ -6337,7 +6634,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 184.15 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6418,6 +6726,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 173.99 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F5102T5E"
+			(at 173.99 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17737"
 			(at 173.99 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6521,6 +6851,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 54.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8362fa33-a9fe-46fb-8207-0fcfabcb32bc")
 		)
@@ -6591,6 +6932,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 54.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 54.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6683,7 +7046,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 133.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 133.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6774,7 +7148,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 199.39 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 199.39 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6855,6 +7240,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 97.79 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3602T5E"
+			(at 97.79 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4360"
 			(at 97.79 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6947,7 +7354,18 @@
 				)
 			)
 		)
-		(property "MPN" "C0805C200J5GACTU"
+		(property "MPN" "CL21C200JBANNNC"
+			(at 217.17 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1798"
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7040,6 +7458,28 @@
 				)
 			)
 		)
+		(property "MPN" "BAS416,115"
+			(at 226.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C89953"
+			(at 226.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "621d25e9-b6e3-49b9-b85d-28dca279cfb9")
 		)
@@ -7120,6 +7560,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F3602T5E"
+			(at 148.59 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4360"
+			(at 148.59 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3b4f76da-67d6-4498-b88d-fc5bf9a37e3d")
 		)
@@ -7190,6 +7652,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 54.61 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 54.61 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
 			(at 54.61 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -7293,6 +7777,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 143.51 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02146a3a-e7bd-432e-b73e-48c8b5d98359")
 		)
@@ -7373,6 +7868,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F3602T5E"
+			(at 120.65 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4360"
+			(at 120.65 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "323e1b67-0861-461a-b5fe-2b29d36ea8ad")
 		)
@@ -7443,6 +7960,28 @@
 			)
 		)
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
+			(at 123.19 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TL074HIDR"
+			(at 123.19 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2878713"
 			(at 123.19 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7561,6 +8100,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CD4060BM96"
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C32699"
 			(at 130.81 30.48 0)
 			(hide yes)
 			(show_name no)
