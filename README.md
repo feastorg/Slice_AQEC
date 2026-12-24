@@ -74,11 +74,16 @@ volts with JP2 and ten times that with JP1.
 **0 V is not proof of pure water.** With no probe, or a broken wire, A0 also reads
 0 V.
 
-**Calibration.** The op-amps' offsets add an estimated 10 to 20 mV: read A0 with
-the cell dry in air and subtract it, then take one point in a conductivity
-standard. Conductivity rises about 2 % per °C and this board does not measure
-temperature: take it from another sensor and correct for it. A0 does not depend
-on the 5 V rail, since the excitation follows it.
+**Calibration.** The op-amps' offsets move A0 by an estimated 10 to 20 mV, up or
+down. Calibrate with two conductivity standards inside the range and fit a line
+through them. A dry cell does not give the zero: a negative offset reads 0 counts,
+the same as none. Conductivity rises about 2 % per °C and this board does not
+measure temperature: take it from another sensor and correct for it. The ADC count
+does not depend on the 5 V rail, since the excitation and the ADC's reference both
+follow it.
+
+**Reading A0.** Wait 10 ms after a change, then average at least 16 readings spread
+over 5 ms or more.
 
 **Excitation.** U3 makes a square wave of about 1.3 kHz (R2, C5; ±15 % from part
 to part, which hardly moves the reading up to 10 mS/cm), ±0.196 V at the cell. R12 and C16
