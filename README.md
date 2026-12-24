@@ -35,6 +35,11 @@ connected. The excitation runs whenever the board has power, and no Nano pin
 stops it: power AQEC off while another slice reads pH or ORP in the same water.
 With a grounded probe beside it, AQEC itself can read about 5 % low (an estimate).
 
+Put at most one sensor without isolation in a tank. AQPH, AQOR, AQEC, AQDO and any
+grounded-junction thermocouple share the Loaf's ground. For the others use
+Slice_ACAR_S2L, Slice_ACAR_L2L or Slice_AOEM, which isolate each probe, and
+thermocouples with insulated junctions.
+
 ## Nano pin map
 
 | Pin | Net | Purpose |
