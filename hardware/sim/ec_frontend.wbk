@@ -5,6 +5,7 @@
       "analysis": "DC",
       "commands": [
         ".dc R100 20 20k 10",
+        ".param RSH=1u",
         ".kicad adjustpaths",
         ".save all"
       ],
@@ -38,7 +39,8 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 10u 70.4m 0 10u",
+        ".tran 1u 77.44m 0 1u",
+        ".param RSH=1T",
         ".kicad adjustpaths",
         ".save all"
       ],
@@ -68,6 +70,7 @@
       "analysis": "AC",
       "commands": [
         ".ac dec 100 1 10meg",
+        ".param RSH=1u",
         ".kicad adjustpaths",
         ".save all"
       ],

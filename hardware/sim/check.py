@@ -66,6 +66,18 @@ def check_mirrors(refs: list[str], cir: str) -> list[str]:
     return failures
 
 
+def check_oscillator(osc: dict, cir: str) -> list[str]:
+    """The bench's square wave must have the period the real R and C give: 2.2 R C x the divider."""
+    real = values(BUILD / "real.xml")
+    rs, r, c = (number(real[osc[k]]) for k in ("rs", "r", "c"))
+    want = 2.2 * r * c * osc["divide"]
+    (line,) = [s for s in cir.splitlines() if s.startswith(osc["source"] + " ")]
+    period = number(re.search(r"pulse\(([^)]*)\)", line).group(1).split()[-1])
+    ok = abs(period - want) <= osc["rtol"] * want and 2 * r <= rs <= 10 * r
+    print(f"oscillator: real {osc['r']}, {osc['c']} give {1 / want:.4g} Hz, bench {osc['source']} {1 / period:.4g} Hz {'ok' if ok else 'FAIL'}")
+    return [] if ok else [f"oscillator: bench period {period:.4g} s, the real parts give {want:.4g} s ({osc['rs']} {rs:.4g} ohm)"]
+
+
 def run(netlist: str, commands: list[str], control: list[str], name: str) -> str:
     deck = "\n".join([netlist, *commands, ".control", "run", *control, ".endc", ".end", ""])
     path = BUILD / f"{name}.cir"
@@ -89,6 +101,8 @@ def main() -> int:
     cir = export(BENCH, "spice", BUILD / "ec_frontend.cir").read_text(encoding="utf-8")
     netlist = "\n".join(line for line in cir.splitlines() if line.strip().lower() != ".end")
     failures = check_mirrors(spec.get("mirrors", []), cir)
+    if "oscillator" in spec:
+        failures += check_oscillator(spec["oscillator"], cir)
 
     by_analysis: dict[str, list[dict]] = {}
     for m in spec["measure"]:

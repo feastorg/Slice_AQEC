@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.4 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.4'
 id: slice-aqec
 name: Aqua Electrical Conductivity Sensor
 summary: Electrical conductivity (EC) measurement slice with oscillator-driven probe interface.
@@ -20,6 +20,11 @@ hardware:
   exceptions:
   - item: zones.front_edge:J2
     reason: BNC jack through the front panel; the case notches it
+  legend:
+    groups:
+    - header: EC PROBE
+      refs:
+      - J2
 interfaces:
   host:
     address_default: null
