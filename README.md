@@ -106,8 +106,10 @@ capacitance, an assumption for about 1 cm² of bare metal:
 Up to 1 nF of cable, about 10 m, settles in 10 µs with C21 across U2B. Cable adds
 to a low reading: +1 % at 0.1 mS/cm for 3 m.
 
-**USB.** A USB cable in the Nano puts about 4 V on the +12V of a Loaf that has
-no power. Power the Loaf, or take the slice out first.
+**USB.** The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at
+about 6.7 V (7.4 V at most), so it stays off while only USB feeds the Slice. USB still puts
+about 4 V on the bus of an unpowered Loaf: do not plug USB into a Slice there. Unplug it
+before you switch the Loaf off: other Slices may lack this protection.
 
 The A0 figures come from the SPICE check in
 `hardware/sim/` (`expect.toml`); run `python3 hardware/sim/check.py` from
