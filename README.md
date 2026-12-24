@@ -17,10 +17,23 @@ TPS60400 charge pump (U4) makes the -5 V rail.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J2 | none (BNC jack) | Conductivity cell: centre pin is the excitation output (CT_EXC_OUT), the outer contact the sense input (CT_SENS_IN) |
+| J2 | EC PROBE (BNC jack) | Conductivity cell: centre pin is the excitation output (CT_EXC_OUT), the outer contact the sense input (CT_SENS_IN) |
 
 On the schematic the BNC's outer contact is the sense input, not ground;
-only its two mounting posts are on GND.
+only its two mounting posts are on GND. So J2 is not like the BNC jacks of the
+other water slices:
+
+- Plug in nothing but a two-electrode conductivity cell. A pH, ORP or oxygen
+  probe would be driven with ±0.2 V.
+- Never connect a voltage to J2. The centre pin is U2A's output with no series
+  resistor, so 12 V there reaches the +5 V rail through the chip.
+- Keep the shell off ground and off every other slice's BNC shell.
+
+**Probes in one tank.** The probe input is not isolated. Do not share a tank with
+an earthed pump or heater unless the Loaf's supply floats and no USB cable is
+connected. The excitation runs whenever the board has power, and no Nano pin
+stops it: power AQEC off while another slice reads pH or ORP in the same water.
+With a grounded probe beside it, AQEC itself can read about 5 % low (an estimate).
 
 ## Nano pin map
 
@@ -45,17 +58,53 @@ only its two mounting posts are on GND.
 
 ## Use
 
-**Cell constant.** JP1 and JP2 are solder jumpers, open as supplied.
-Close one of them to give U2B its feedback resistor:
+**Range.** JP1 and JP2 are solder jumpers, open as supplied. **Until one is closed,
+U2B has no feedback and A0 means nothing.** The jumper sets the range, and any
+cell works with either:
 
-| Jumper | Feedback | Cell (schematic label) |
-| --- | --- | --- |
-| JP2 | R4, 820 Ω | K = 1 |
-| JP1 | R3, 8.2 kΩ | K = 10 |
+| Jumper | Feedback | A0 per mS/cm | Top with K = 1 | Top with K = 10 |
+| --- | --- | --- | --- | --- |
+| JP1 | R3, 8.2 kΩ | 1.61 V / K | 2 mS/cm | 20 mS/cm |
+| JP2 | R4, 820 Ω | 0.161 V / K | 20 mS/cm | 200 mS/cm |
 
-With JP2 closed, A0 reads about 160.8 / R volts for a cell resistance of
-R ohms: 0.161 V at 1 kΩ and 1.61 V at 100 Ω. JP1 gives the same curve at
-ten times the resistance. These figures come from the SPICE check in
+The tops are at about 3.2 V on A0. JP2 with a K = 1 cell gives 33 ADC counts per
+mS/cm, or 0.03 mS/cm a count. For a cell resistance of R ohms, A0 is 160.8 / R
+volts with JP2 and ten times that with JP1.
+
+**0 V is not proof of pure water.** With no probe, or a broken wire, A0 also reads
+0 V.
+
+**Calibration.** The op-amps' offsets move A0 by an estimated 10 to 20 mV, up or
+down. Calibrate with two conductivity standards inside the range and fit a line
+through them. A dry cell does not give the zero: a negative offset reads 0 counts,
+the same as none. Conductivity rises about 2 % per °C and this board does not
+measure temperature: take it from another sensor and correct for it. The ADC count
+does not depend on the 5 V rail, since the excitation and the ADC's reference both
+follow it.
+
+**Reading A0.** Wait 10 ms after a change, then average at least 16 readings spread
+over 5 ms or more.
+
+**Excitation.** U3 makes a square wave of about 1.3 kHz (R2, C5; ±15 % from part
+to part, which hardly moves the reading up to 10 mS/cm), ±0.196 V at the cell. R12 and C16
+average A0 over 1 ms. Bare metal or graphite electrodes work; platinised ones
+are better at the top of the range. Simulated errors with 10 µF of electrode
+capacitance, an assumption for about 1 cm² of bare metal:
+
+| K = 1 cell | 28 Hz | 500 Hz | 1.3 kHz |
+| --- | --- | --- | --- |
+| 0.1 mS/cm | 0 % | 0 % | 0 % |
+| 1 mS/cm | -20 % | 0 % | 0 % |
+| 10 mS/cm | -89 % | -7 % | -1.4 % |
+| 20 mS/cm | -94 % | -27 % | -9 % |
+
+Up to 1 nF of cable, about 10 m, settles in 10 µs with C21 across U2B. Cable adds
+to a low reading: +1 % at 0.1 mS/cm for 3 m.
+
+**USB.** A USB cable in the Nano puts about 4 V on the +12V of a Loaf that has
+no power. Power the Loaf, or take the slice out first.
+
+The A0 figures come from the SPICE check in
 `hardware/sim/` (`expect.toml`); run `python3 hardware/sim/check.py` from
 the repo root with `kicad-cli` and `ngspice` on PATH.
 

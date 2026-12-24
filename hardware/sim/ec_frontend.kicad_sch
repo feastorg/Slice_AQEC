@@ -1053,6 +1053,598 @@
 			(embedded_fonts no)
 		)	)
 	(symbol
+		(lib_id "Device:C")
+		(at 195.58 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5ec0788-1f73-5861-b26c-cf3a75d05078")
+		(property "Reference" "C21"
+			(at 199.39 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p 50V C0G"
+			(at 199.39 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Device" "C"
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Params" "c=100p"
+			(at 199.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "423eda2f-2b0e-51d5-83b1-ec455254d60d")
+		)
+		(pin "2"
+			(uuid "59f7fc00-23c2-5f21-a315-2add7ce7bae3")
+		)
+		(instances
+			(project "ec_frontend"
+				(path "/3b1f6a2e-5c0d-4e8a-9f61-aec0e0c0f001"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195.58 87.63) (xy 195.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "995a96a3-1b86-555c-800a-92b35ac985cb")
+	)
+	(wire
+		(pts
+			(xy 195.58 95.25) (xy 195.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0a0e16f-4349-5486-8724-9c009d65cdde")
+	)
+	(label "TIA_OUT"
+		(at 195.58 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30f14bba-6fa0-5145-8b65-0ebdf91fec36")
+	)
+	(label "CT_SENS_IN"
+		(at 195.58 97.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b94cdb45-c405-5a15-bd12-679dfaead479")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 210.82 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "101cfbd5-36ed-5a46-8bdf-5e6ca74b1d18")
+		(property "Reference" "C100"
+			(at 214.63 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 214.63 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Device" "C"
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Params" "c=10u"
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a2b68263-6495-57d6-8451-4d4573f3d4ce")
+		)
+		(pin "2"
+			(uuid "af68127b-0288-59a2-a02c-beb9e454a821")
+		)
+		(instances
+			(project "ec_frontend"
+				(path "/3b1f6a2e-5c0d-4e8a-9f61-aec0e0c0f001"
+					(reference "C100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 210.82 87.63) (xy 210.82 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddce7464-3433-5603-b2bc-6f06bb3500fb")
+	)
+	(wire
+		(pts
+			(xy 210.82 95.25) (xy 210.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3f0d4c-9903-5764-8b2a-ab31bd6c0aed")
+	)
+	(label "CELL"
+		(at 210.82 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a92e574-30f1-59d6-8e27-c7daaaf44614")
+	)
+	(label "CT_SENS_IN"
+		(at 210.82 97.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "90cf0df5-8469-5400-b6ab-3ea85d71f59c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46044758-70cb-5841-aee1-827f4fcbdf55")
+		(property "Reference" "R101"
+			(at 229.87 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RSH"
+			(at 229.87 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Params" "r={RSH}"
+			(at 229.87 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "798ea820-3a4f-5d6f-905d-b7f1f8de32fc")
+		)
+		(pin "2"
+			(uuid "6950d812-543d-5bca-b289-4c9e857d5f9d")
+		)
+		(instances
+			(project "ec_frontend"
+				(path "/3b1f6a2e-5c0d-4e8a-9f61-aec0e0c0f001"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 87.63) (xy 226.06 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68cdd90d-ae29-5ac8-8b57-c1eb4638b53b")
+	)
+	(wire
+		(pts
+			(xy 226.06 95.25) (xy 226.06 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "034df051-b7e2-5371-957c-b4a8187d20e3")
+	)
+	(label "CELL"
+		(at 226.06 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "526bbf5e-d92f-5505-836a-dd40d6c61878")
+	)
+	(label "CT_SENS_IN"
+		(at 226.06 97.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffd72905-f76d-5c75-a8c9-63e3c7679ebf")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 241.3 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4776ec98-5866-59fd-9cae-bc05d2cf1dc1")
+		(property "Reference" "C101"
+			(at 245.11 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 245.11 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Device" "C"
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Params" "c=100p"
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d1281eab-b964-5588-ad86-f5fd61f1fb30")
+		)
+		(pin "2"
+			(uuid "d5b11971-b1ea-553b-bdce-62733f17b196")
+		)
+		(instances
+			(project "ec_frontend"
+				(path "/3b1f6a2e-5c0d-4e8a-9f61-aec0e0c0f001"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.3 87.63) (xy 241.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b8ef17d-1684-5e93-b49e-33250351f1cc")
+	)
+	(wire
+		(pts
+			(xy 241.3 95.25) (xy 241.3 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f247d523-0f95-5feb-96ff-45cc7229d4b2")
+	)
+	(label "CT_EXC_OUT"
+		(at 241.3 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13384a5f-b0b9-507c-84ad-db55d996c6a6")
+	)
+	(label "CT_SENS_IN"
+		(at 241.3 97.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "456c00da-52c9-5f92-ac10-b5d7bb211186")
+	)
+	(symbol
 		(lib_id "Simulation_SPICE:VDC")
 		(at 25.40 40.64 0)
 		(unit 1)
@@ -1571,7 +2163,7 @@
 				(justify left)
 			)
 		)
-		(property "Sim.Params" "type=\"V\" model=\"dc 5 ac 1 pulse(-5 5 0 1u 1u 17.6m 35.2m)\" lib=\"\""
+		(property "Sim.Params" "type=\"V\" model=\"dc 5 ac 1 pulse(-5 5 0 1u 1u 386.2u 774.4u)\" lib=\"\""
 			(at 29.21 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1835,7 +2427,7 @@
 		)
 		(uuid "93ed73ce-6504-54e2-a68e-8e4928d086c1")
 	)
-	(label "CT_SENS_IN"
+	(label "CELL"
 		(at 119.38 97.79 270)
 		(effects
 			(font
@@ -4712,7 +5304,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20p 50V C0G"
+		(property "Value" "100n 50V X7R"
 			(at 234.95 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4771,7 +5363,7 @@
 				(justify left)
 			)
 		)
-		(property "Sim.Params" "c=20p"
+		(property "Sim.Params" "c=100n"
 			(at 234.95 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5116,7 +5708,7 @@
 			)
 		)
 	)
-	(text "AQEC EC front-end test bench (simulation only; nothing here is on the board).\nMirrors hardware/ec_driver_amp.kicad_sch: same refs and values for R3-R12, C16, D2-D4;\nU201-U204 are U2 sections A-D (TL074, TI SLOJ068 macromodel in models/).\nStimulus: V1/V2 stand in for +5V and the TPS60400 -5V rail (ideal);\nV3 stands in for CD4060 Q4 (U3 pin 7, VDD +5V / VSS -5V): +/-5 V square at 1/(2.2 R2 C5)/16 = 28.4 Hz.\nR100 is the EC cell (probe) between the BNC centre (CT_EXC_OUT) and shell (CT_SENS_IN).\nJP2 closed (K = 1, Rf = R4); JP1 open, so R3 hangs off the TIA output.\nChecks: expect.toml, run by check.py."
+	(text "AQEC EC front-end test bench (simulation only; nothing here is on the board).\nMirrors hardware/ec_driver_amp.kicad_sch: same refs and values for R3-R12, C16, C21, D2-D4;\nU201-U204 are U2 sections A-D (TL074, TI SLOJ068 macromodel in models/).\nStimulus: V1/V2 stand in for +5V and the TPS60400 -5V rail (ideal);\nV3 stands in for CD4060 Q4 (U3 pin 7, VDD +5V / VSS -5V): +/-5 V square at 1/(2.2 R2 C5)/16 = 1291 Hz.\nR100 is the EC cell (probe) between the BNC centre (CT_EXC_OUT) and shell (CT_SENS_IN), in series with\nC100, the electrodes' double layer (10 uF, bare metal; an assumption). C101 is 1 m of cable.\nR101 shorts C100 for the DC and AC analyses (RSH = 1u) and is open in TRAN (RSH = 1T).\nJP2 closed (K = 1, Rf = R4); JP1 open, so R3 hangs off the TIA output.\nChecks: expect.toml, run by check.py."
 		(exclude_from_sim yes)
 		(at 25.4 165.1 0)
 		(effects
