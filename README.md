@@ -117,7 +117,9 @@ The A0 figures come from the SPICE check in
 `hardware/sim/` (`expect.toml`); run `python3 hardware/sim/check.py` from
 the repo root with `kicad-cli` and `ngspice` on PATH.
 
-Firmware: none yet.
+Firmware: only a bench test sketch, a PlatformIO project in `firmware/`. Once a
+second it prints the raw A0 counts and the e-stop input on serial, for the steps of
+[`docs/testing.md`](docs/testing.md). It computes no conductivity and has not run on hardware.
 
 **D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on:
 U5 keeps such a sketch from holding the other Slices at run, but this Slice would no
