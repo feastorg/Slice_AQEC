@@ -10,7 +10,7 @@ fails, switch off, do what it says, and repeat it before you go on. The simulati
 [README](../README.md#use).
 
 - **You need** a Nano with a test sketch; a bench supply for 12 V with a current limit and an output
-  switch; a meter; an oscilloscope; three plug wires for the bus socket J1; 1 kΩ on two clip leads, the
+  switch; a meter; an oscilloscope; four plug wires for the bus socket J1; 1 kΩ on two clip leads, the
   **stop lead**; solder and an iron for JP2; a BNC lead with two clips; 100 Ω and another 1 kΩ, both 1 %;
   and for the last section a conductivity cell with a BNC plug, K = 1, a conductivity standard of 12.88
   mS/cm in a beaker, and a thermometer.
@@ -24,11 +24,13 @@ fails, switch off, do what it says, and repeat it before you go on. The simulati
   the input is not isolated, and the board drives the water with ±0.2 V as long as it has power.
 - **"Switch off"** means: take the USB cable out, switch the 12 V off, and wait until +5V reads under 0.5
   V. **If something smokes or gets hot: the 12 V first, at the supply's output switch, then USB.**
-- **Where to clip.** Ground is the end of C16 nearer the board's title, "A0" its other end. **J2's shell
-  is not ground here:** the oscilloscope's ground never goes on it. An earthed oscilloscope or a PC earths
-  the board, which is harmless until a cell stands in earthed water. "+12V" is the bare pad of D5, which
-  is not fitted, nearer the bus socket J1, "+5V" the Nano's 5V pin, "−5V" the end of C14 nearer the
-  board's title.
+- **Where to clip.** Ground is the end of C16 nearer the board's title, "A0" its other end. On the bench,
+  a plug wire in J1 pin 5 ("GND") is the ground to clip to, for the oscilloscope and the meter's black
+  lead. **J2's shell is not ground here:** the oscilloscope's ground never goes on it. An earthed
+  oscilloscope or a PC earths the board, which is harmless until a cell stands in earthed water. "+12V" is
+  the bare pad of D5, which is not fitted, nearer the bus socket J1, "+5V" the Nano's 5V pin (with the
+  Nano out: the 4th hole from the end away from "USB", on the side away from the bus socket), "−5V" the
+  end of C14 nearer the board's title.
 
 ## Before power
 
@@ -45,6 +47,8 @@ fails, switch off, do what it says, and repeat it before you go on. The simulati
    | U1 pin 1 (back, at `*`), on the pin itself | +5V | under 1 Ω | open: solder it. Without it +5V follows the 12 V and destroys D1 and U2 to U4 |
    | J2's shell | GND | above 1 kΩ | near 0: solder between the shell's pin and ground |
    | J2's centre | J2's shell | above 1 kΩ | near 0: a short at J2 |
+   | the end of R4 nearer JP2 | J2's shell | under 1 Ω | JP2 is not closed |
+   | the end of R3 nearer JP1 | J2's shell | about 9 kΩ | near 0: JP1 is closed too |
 
 ## First power
 
@@ -77,19 +81,20 @@ J2 empty.
 From here on: 12 V on first, then USB. J2's centre is an output with nothing to limit it, and J2's shell
 is an input: neither may touch ground, +5V or 12 V.
 
-6. **The drive.** J2 empty, oscilloscope tip on J2's centre, its ground on GND, not on the shell: a square
-   wave of 0.36 to 0.41 V peak to peak around 0 V, 1.1 to 1.5 kHz (calculated). It never stops while the
-   board has power.
+6. **The drive.** J2 empty, oscilloscope tip on the end of R11 nearer J2, the same net as J2's centre, its
+   ground on GND, not on the shell: a square wave of 0.36 to 0.41 V peak to peak around 0 V, 1.1 to 1.5
+   kHz (calculated). It never stops while the board has power.
    - Nothing: check U3, R2, C5 and −5V. Right shape, wrong height: check R10 and R11. Then take the
      oscilloscope off.
-7. **J2 empty.** Meter on A0 and GND: under 25 mV, and the sketch prints 0 to 5. So 0 is not a proof of
-   pure water.
-   - Higher: check JP2 and U2. A0 at 0.6 V whatever you do: D4 is turned round.
-8. **Resistors for water.** The BNC lead in J2, its clips on a resistor. 100 Ω: A0 reads 1.45 to 1.70 V. 1
-   kΩ: 0.13 to 0.19 V (both calculated, the op-amps' offsets included). Write the first down as **A**. The
-   sketch prints 1023 × A0 / (+5V), within 5 counts.
-   - 0 V with both: check JP2, R4 and the lead. About half: check D2, D3 and R5 to R9. Right at A0 but the
-     counts are wrong: the Nano's seat, or its A0.
+7. **J2 empty.** Meter on A0 and GND: between −25 and +25 mV, and the sketch prints 0 to 5. So 0 is not a
+   proof of pure water.
+   - Outside: check JP2 and U2.
+8. **Resistors for water.** The BNC lead in J2, its clips on a resistor. 100 Ω: A0 reads 1.45 to 1.70 V.
+   Switch off before you change the resistor. 1 kΩ: 0.13 to 0.19 V (both calculated, the op-amps' offsets
+   included). Write the first down as **A**. The sketch prints 1023 × A0 / (+5V), within 5 counts.
+   - 0 V with both: check the lead, its clips and J2's joints. Above 4 V with both: JP2 or R4 is open. 0.5
+     to 0.9 V at 100 Ω but 1 kΩ right: D4 is turned round. About half with both: check D2, D3 and R5 to
+     R9. Right at A0 but the counts are wrong: the Nano's seat, or its A0.
    - Only if you will use JP1: switch off, open JP2, close JP1, and 1 kΩ gives 1.45 to 1.70 V. Then switch
      off, open JP1 and close JP2 again.
 
@@ -103,17 +108,19 @@ This Slice goes on driving the cell with ±0.2 V in a stop, which is harmless. I
    sketch prints 1.
    - Always 0: check R13, R17 and U5. Always 1: check R14 and U5. In both cases switch off and take the
      stop lead and its wire off before you go on.
-10. **On a Loaf** with its e-stop wired and no other Slice in it. Switch off and take the supply's wires
-    out of J1. The BNC lead in J2 with 100 Ω on its clips. Seat the Slice with the Loaf off. Loaf on, then
+10. **On a Loaf** with its e-stop wired and no other Slice in it. Switch off and take all plug wires out
+    of J1. The BNC lead in J2 with 100 Ω on its clips. Seat the Slice with the Loaf off. Loaf on, then
     USB: A0 is A, within 2 %. Stop released: the sketch prints 1. Pressed: 0. Released: 1. Then USB out
     **first**, and the Loaf off.
     - Wrong only here: check the Slice's seat and the Loaf's e-stop.
 
 ## An hour in the case
 
-11. On the Loaf or the bench supply, 100 Ω on the BNC lead, the case closed as far as the leads allow.
-    Note A0, +5V and −5V at the start and after one hour: A0 has moved by less than 2 % (my own limit),
-    and nothing on the board is too hot to touch.
+11. Back on the bench supply: everything off, plug wires as under First power, polarity checked with the
+    meter again, limit 0.3 A. 100 Ω on the BNC lead, the case closed as far as the leads allow. Note A0,
+    +5V and −5V at the start and after one hour. Read them with the case open, then close it. In between,
+    watch the sketch's count. A0 has moved by less than 2 % (my own limit), and nothing on the board is
+    too hot to touch.
     - If it moved more, together with +5V or −5V: look at U1 and U4. If not: at U2 and the clips.
 
 ## Cell
@@ -122,10 +129,11 @@ Only a two-electrode conductivity cell. Never a pH, ORP or oxygen probe: they fi
 act on them. The beaker stands on wood or plastic, with no earthed heater, stirrer or thermocouple and no
 other probe in it.
 
-12. Switch off, take the BNC lead out, put the cell in, its electrodes covered by the standard, no
-    bubbles. Switch on, wait until A0 stands still. With a standard of 12.88 mS/cm at 25 °C and a K = 1
-    cell, A0 reads 1.8 to 2.4 V (calculated for a cell constant within 10 %; another K divides it).
-    Conductivity rises about 2 % per °C: write the temperature down. In air A0 falls under 25 mV again.
+12. Slice out of the case, on the bench supply. Switch off, take the BNC lead out, put the cell in, its
+    electrodes covered by the standard, no bubbles. Switch on, wait until A0 stands still. With a standard
+    of 12.88 mS/cm at 25 °C and a K = 1 cell, A0 reads 1.8 to 2.4 V (calculated for a cell constant within
+    10 %; another K divides it). Conductivity falls about 2 % for each °C below 25: at 20 °C expect 1.6 to
+    2.2 V. Write the temperature down. In air A0 falls under 25 mV again.
     - 0 V in the standard: the cell or its cable is open. Near 3.2 V or above: it is shorted, or K is
       below 1. Too low: bubbles, a dirty cell, or not enough standard.
 13. Back in the standard, pull the USB cable out: A0 moves by less than 2 % (my own limit). If it moves
@@ -145,8 +153,8 @@ INT and SYNC have not been tested.
 | 3: −5V | −4.6 to −5.1 V | | |
 | 5: peak on +5V | under 5.5 V | | |
 | 6: height, frequency | 0.36 to 0.41 V, 1.1 to 1.5 kHz | | |
-| 7: A0, J2 empty | under 25 mV | | |
+| 7: A0, J2 empty | −25 to +25 mV | | |
 | 8: A0 at 100 Ω (A), at 1 kΩ | 1.45 to 1.70 V, 0.13 to 0.19 V | | |
 | 11: A0 after an hour | within 2 % | | |
-| 12: A0 in the standard, temperature | 1.8 to 2.4 V at 12.88 mS/cm, K = 1 | | |
+| 12: A0 in the standard, temperature | 1.8 to 2.4 V at 25 °C, 12.88 mS/cm, K = 1 | | |
 | 9, 10 and 13: as written | yes | | |
